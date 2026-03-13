@@ -3,6 +3,12 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "description": "Plateforme de jeux digitaux pour engager vos communautés autour du football.",
+  "author": "Yassine El Hassani <ya.elhassani403@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YassineElHassani/YouCanWin.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -11,8 +17,12 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.36.0",
+    "lucide-react": "^0.577.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
+    "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.2.1"
   },
   "devDependencies": {
