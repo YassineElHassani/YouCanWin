@@ -96,7 +96,7 @@ const Backoffice: React.FC = () => {
 
         {/* CTA Button */}
         <FadeIn delay={0.6} direction="up" className="text-center">
-          <a href="#contact" className="inline-flex items-center justify-center gap-2 bg-[#128a43] text-white font-semibold px-8 py-3.5 rounded-lg hover:bg-green-700 transition-all shadow-sm border border-transparent text-[15px] hover:-translate-y-1 duration-300">
+          <a href="#contact" className="inline-flex items-center justify-center gap-2 bg-[#16A34A] text-white font-semibold px-8 py-3.5 rounded-lg hover:bg-green-700 transition-all shadow-sm border border-transparent text-[15px] hover:-translate-y-1 duration-300">
             Demander un accès au backoffice
             <ChevronRight size={18} className="mt-px" />
           </a>

@@ -52,7 +52,7 @@ const Experience: React.FC = () => {
             <h3 className="text-xl font-bold text-white mb-3">
               Viralité organique
             </h3>
-            <p className="text-[#16A34A] text-[15px] leading-relaxed">
+            <p className="text-green-50 text-[15px] leading-relaxed">
               Les fans partagent et échangent entre eux
             </p>
           </StaggerItem>
